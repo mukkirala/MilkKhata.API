@@ -1,0 +1,36 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+_UpgradeReport_Files/
+packages/
+*.nupkg
+*.nuget.targets
+
+## ASP.NET
+appsettings.Production.json
+appsettings.Secrets.json
+secrets.json
+
+## Logs
+logs/
+*.log
+
+## EF Migrations (keep migrations, ignore backup files)
+*.bak
+
+## Docker
+.dockerignore
+
+## OS
+.DS_Store
+Thumbs.db
+
+## IDE
+.idea/
+.vscode/
+*.swp
